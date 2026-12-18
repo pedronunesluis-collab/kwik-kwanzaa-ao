@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <rect width="400" height="560" rx="24" fill="#FFD700"/>
+  
+  <!-- Cuca oval logo -->
+  <ellipse cx="200" cy="100" rx="110" ry="80" fill="#cc0000" stroke="#FFD700" stroke-width="4"/>
+  <ellipse cx="200" cy="100" rx="100" ry="72" fill="#cc0000" stroke="#FFD700" stroke-width="2"/>
+  <!-- Inner gold oval border -->
+  <ellipse cx="200" cy="100" rx="96" ry="68" fill="none" stroke="#FFD700" stroke-width="2.5"/>
+  
+  <!-- Bird silhouette (simplified) -->
+  <path d="M155,70 Q175,50 200,58 Q225,50 245,70 L230,78 Q215,65 200,72 Q185,65 170,78 Z" fill="white"/>
+  
+  <!-- Cuca text -->
+  <text x="200" y="118" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="900" font-size="40" fill="#FFD700">Cuca</text>
+  <text x="200" y="137" text-anchor="middle" font-family="Arial" font-weight="700" font-size="13" fill="white" letter-spacing="4">CERVEJA</text>
+  
+  <!-- Tagline -->
+  <text x="200" y="208" text-anchor="middle" font-family="Arial" font-weight="900" font-size="15" fill="#8B0000" letter-spacing="1">BEM GELADA, COMO DEVE SER.</text>
+  
+  <!-- Badge -->
+  <rect x="50" y="220" width="300" height="44" rx="8" fill="#cc0000"/>
+  <text x="200" y="248" text-anchor="middle" font-family="Arial" font-weight="900" font-size="19" fill="white" letter-spacing="2">DESCONTO ESPECIAL</text>
+  
+  <!-- Subtitle -->
+  <text x="200" y="292" text-anchor="middle" font-family="Arial" font-size="17" fill="#8B0000" font-weight="600">Digite o cupom de desconto</text>
+  
+  <!-- Code box -->
+  <rect x="40" y="305" width="320" height="72" rx="8" fill="white"/>
+  <text x="200" y="358" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900" font-size="52" fill="#cc0000" letter-spacing="2">16482753</text>
+  
+  <!-- Barcode box -->
+  <rect x="40" y="393" width="320" height="80" rx="12" fill="white"/>
+  <g fill="#111">
+    <rect x="60" y="401" width="3" height="48"/><rect x="66" y="401" width="5" height="48"/>
+    <rect x="74" y="401" width="2" height="48"/><rect x="79" y="401" width="4" height="48"/>
+    <rect x="86" y="401" width="3" height="48"/><rect x="92" y="401" width="6" height="48"/>
+    <rect x="101" y="401" width="2" height="48"/><rect x="106" y="401" width="4" height="48"/>
+    <rect x="113" y="401" width="3" height="48"/><rect x="119" y="401" width="5" height="48"/>
+    <rect x="127" y="401" width="2" height="48"/><rect x="132" y="401" width="4" height="48"/>
+    <rect x="139" y="401" width="3" height="48"/><rect x="145" y="401" width="6" height="48"/>
+    <rect x="154" y="401" width="2" height="48"/><rect x="159" y="401" width="4" height="48"/>
+    <rect x="166" y="401" width="3" height="48"/><rect x="172" y="401" width="5" height="48"/>
+    <rect x="180" y="401" width="2" height="48"/><rect x="185" y="401" width="4" height="48"/>
+    <rect x="192" y="401" width="3" height="48"/><rect x="198" y="401" width="6" height="48"/>
+    <rect x="207" y="401" width="2" height="48"/><rect x="212" y="401" width="4" height="48"/>
+    <rect x="219" y="401" width="3" height="48"/><rect x="225" y="401" width="5" height="48"/>
+    <rect x="233" y="401" width="2" height="48"/><rect x="238" y="401" width="4" height="48"/>
+    <rect x="245" y="401" width="3" height="48"/><rect x="251" y="401" width="6" height="48"/>
+    <rect x="260" y="401" width="2" height="48"/><rect x="265" y="401" width="4" height="48"/>
+    <rect x="272" y="401" width="3" height="48"/><rect x="278" y="401" width="5" height="48"/>
+    <rect x="286" y="401" width="2" height="48"/><rect x="291" y="401" width="4" height="48"/>
+    <rect x="298" y="401" width="3" height="48"/><rect x="304" y="401" width="6" height="48"/>
+    <rect x="313" y="401" width="2" height="48"/><rect x="318" y="401" width="3" height="48"/>
+    <rect x="324" y="401" width="3" height="48"/>
+  </g>
+  <text x="200" y="487" text-anchor="middle" font-family="Arial" font-size="16" fill="#333" letter-spacing="12">16482753</text>
+</svg>
