@@ -1390,7 +1390,7 @@ function renderVsl() {
             <span class="fb-viewers">${FbIcons.eye}<span id="fb-viewers">1.584</span></span>
           </div>
           <div id="fb-floating-reactions" class="fb-floating-reactions" aria-hidden="true"></div>
-          <vturb-smartplayer id="vid-6b1efe5dd3bd028d4235ba11" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 180% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>
+          <vturb-smartplayer id="vid-6b2dc8906583dab73b6e869d" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 180% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>
         </div>
 
         <div class="fb-stats">
