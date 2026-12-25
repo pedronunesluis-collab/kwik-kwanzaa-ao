@@ -741,7 +741,7 @@ function bindSaqueSucesso() {
 }
 
 // --- VSL / Facebook Live Page ---
-const VTURB_PLAYER_SRC = 'vturb-player.js';
+const VTURB_PLAYER_SRC = 'vturb-player.js?v=20261225b';
 const KWIK_WHATSAPP_NUMBER = '244900000000'; // Substitua pelo número oficial do WhatsApp se desejar
 
 let vslTimers = [];
